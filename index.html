@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cat Cursor: your mouse pointer as an animal</title>
+<meta name="description" content="Open this page and your mouse pointer turns into a random animal. The app does the same on your whole Mac or Windows desktop.">
+<meta property="og:title" content="Cat Cursor: your mouse pointer as an animal">
+<meta property="og:description" content="Open the page and your pointer turns into a random animal.">
+<meta property="og:image" content="https://mustard-seed-solutions-sp-z-o-o.github.io/cat-cursor/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#dbe3eb">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="./">Cat Cursor</a>
+  <a href="https://github.com/Mustard-Seed-Solutions-Sp-z-o-o/cat-cursor">Source on GitHub</a>
+</header>
+
+<main>
+  <section class="top">
+    <h1><span id="lead">Your pointer is</span> <span id="name">an animal.</span></h1>
+    <p id="how">Click and it swats. Shake the mouse and it gets dizzy. Scroll and it kneads. Leave it alone and it washes, then falls asleep.</p>
+    <p class="buttons">
+      <button id="another" class="main" type="button">Another animal</button>
+      <button id="toggle" type="button">Normal pointer</button>
+    </p>
+  </section>
+
+  <section>
+    <h2>Pick one yourself</h2>
+    <div id="faces" class="faces"></div>
+  </section>
+
+  <section class="get">
+    <h2>Have it on your whole desktop</h2>
+    <p>The app replaces the real pointer everywhere, not only on this page. The red dot is the exact spot you click, so you can keep working. It's free.</p>
+    <div class="systems">
+      <div>
+        <h3>Mac</h3>
+        <p>Apple silicon, macOS 14 or later. The first time, allow it in System Settings &gt; Privacy &amp; Security with Open Anyway.</p>
+        <a class="button main" href="https://github.com/Mustard-Seed-Solutions-Sp-z-o-o/cat-cursor/releases/latest">Download for Mac</a>
+      </div>
+      <div>
+        <h3>Windows, test version</h3>
+        <p>64-bit Windows 10 or 11. It isn't signed yet, so Windows may warn you or refuse to start it.</p>
+        <a class="button" href="https://github.com/Mustard-Seed-Solutions-Sp-z-o-o/cat-cursor/releases/latest">Get the test version</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Inspired by the cat cursor website by <a href="https://x.com/bitan_builds">@bitan_builds</a>. Thank you! This one has its own drawings and code.</p>
+  <p>Made by <a href="https://mustardseedmt.com">Mustard Seed Solutions</a>.</p>
+</footer>
+
+<div id="dot" hidden></div>
+<canvas id="pet" aria-hidden="true"></canvas>
+<script src="pet.js"></script>
+</body>
+</html>
