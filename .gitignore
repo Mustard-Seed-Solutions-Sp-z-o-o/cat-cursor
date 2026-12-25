@@ -1,0 +1,7 @@
+build/
+*.dmg
+*.exe
+*.cat
+.DS_Store
+*.mp4
+*.wav
