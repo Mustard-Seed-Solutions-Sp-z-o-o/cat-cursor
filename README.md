@@ -6,6 +6,8 @@ A cat that chases a laser dot, as your real mouse pointer. The dot is where you 
 
 33 characters: 10 cats, 6 sticker cats, 12 animals (fox, shiba, bunny, panda, honey bear, red panda, raccoon, mouse, pig, koala, little dragon, Christmas reindeer) and 5 from old stories (Cheshire Cat, White Rabbit, Monkey King, nine-tailed fox, Puss in Boots).
 
+**[Try it in your browser](https://mustard-seed-solutions-sp-z-o-o.github.io/cat-cursor/)**: open the page and your pointer turns into a random animal.
+
 **[Download Cat Cursor](https://github.com/Mustard-Seed-Solutions-Sp-z-o-o/cat-cursor/releases/latest)**: version 3.0 for Mac, and a test version for Windows. Your computer may warn you the first time you open it; the download page says what to do.
 
 https://github.com/user-attachments/assets/3535ce64-ddaf-44c2-8e44-8ecd05fc4912
