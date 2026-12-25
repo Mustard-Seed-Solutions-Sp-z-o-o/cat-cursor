@@ -1,8 +1,23 @@
 # Cat Cursor
 
+<img src="https://github.com/user-attachments/assets/fa7c0fe3-b4e0-4617-9ebb-9e1cf4fd4cb7" width="1600" alt="Cat Cursor for Mac and Windows: eight of the characters standing in a row">
+
 A cat that chases a laser dot, as your real mouse pointer. The dot is where you point; the cat runs after it, sits down, washes, naps, swats when you click and holds on when you drag.
 
 33 characters: 10 cats, 6 sticker cats, 12 animals (fox, shiba, bunny, panda, honey bear, red panda, raccoon, mouse, pig, koala, little dragon, Christmas reindeer) and 5 from old stories (Cheshire Cat, White Rabbit, Monkey King, nine-tailed fox, Puss in Boots).
+
+**[Download Cat Cursor](https://github.com/Mustard-Seed-Solutions-Sp-z-o-o/cat-cursor/releases/latest)**: version 3.0 for Mac, and a test version for Windows. Your computer may warn you the first time you open it; the download page says what to do.
+
+https://github.com/user-attachments/assets/3535ce64-ddaf-44c2-8e44-8ecd05fc4912
+
+| | |
+|---|---|
+| <img src="https://github.com/user-attachments/assets/831f4bd2-fec9-44d3-bd47-97f92d06af91" alt="A calico cat swats at a folder on a Mac desktop"><br>Click, and it swats | <img src="https://github.com/user-attachments/assets/d93dab2d-09e3-4ea2-a0c3-a2c1388abc8e" alt="A little dragon runs across a window full of character pictures"><br>33 characters to pick from |
+| <img src="https://github.com/user-attachments/assets/a21e8811-f30d-4df4-a492-404979f5f454" alt="A nine-tailed fox drags a photo onto a folder on a Windows desktop"><br>On Windows too: it holds on when you drag | <img src="https://github.com/user-attachments/assets/4ed84fb6-b656-4bb3-8af4-f101de065dd4" alt="The Monkey King sits down with stars around his head"><br>Shake the mouse, and it gets dizzy |
+
+The desktops in the video and the pictures are simulated. The characters and their moves come from the app.
+
+Inspired by the cat cursor website by [@bitan_builds](https://x.com/bitan_builds). Thank you! This is a separate app with its own drawings and code.
 
 Everything is drawn and voiced by the code in this folder. There are no image files, sound files, downloads, web pages or network connections in it.
 
